@@ -4,7 +4,7 @@ title: Riseworks CNC – Support
 
 # Support
 
-**Questions, problems or ideas?** [Open an issue on GitHub](https://github.com/erik-rise/riseworks-cnc/issues/new). Please include your Mac model, macOS version, machine model and what you were doing when the problem happened.
+**Questions, problems or ideas?** Email [dev@rise.se](mailto:dev@rise.se), or [open an issue on GitHub](https://github.com/erik-rise/riseworks-cnc/issues/new). Please include your Mac model, macOS version, machine model and what you were doing when the problem happened.
 
 ## Requirements
 

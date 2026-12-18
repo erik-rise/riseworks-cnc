@@ -14,8 +14,8 @@ Riseworks CNC does not collect, store or share any personal data.
 - If you choose to use the camera to find the corner of the workpiece, the image is processed on your Mac and is not saved or sent anywhere.
 - Purchases are handled by Apple through the App Store. We do not receive your payment details.
 
-If you contact us through GitHub, we see what you write there, under GitHub's own privacy policy.
+If you email us or write on GitHub, we see what you send us and use it only to answer you.
 
-Questions about privacy: [open an issue on GitHub](https://github.com/erik-rise/riseworks-cnc/issues/new).
+Questions about privacy: email [dev@rise.se](mailto:dev@rise.se).
 
 [Back](index.md) · [Support](support.md)
